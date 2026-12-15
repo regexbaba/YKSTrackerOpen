@@ -1,0 +1,4274 @@
+[
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Paragraf",
+  "counts": [
+   22,
+   22,
+   26,
+   25,
+   26,
+   26,
+   26,
+   26,
+   27
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Cümlede Anlam",
+  "counts": [
+   7,
+   3,
+   6,
+   3,
+   3,
+   4,
+   5,
+   3,
+   3
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Sözcükte Anlam",
+  "counts": [
+   3,
+   3,
+   1,
+   5,
+   4,
+   3,
+   5,
+   4,
+   3
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Dil Bilgisi",
+  "counts": [
+   1,
+   8,
+   3,
+   2,
+   3,
+   2,
+   0,
+   3,
+   3
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Yazım Kuralları",
+  "counts": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Noktalama İşaretleri",
+  "counts": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Ses Bilgisi",
+  "counts": [
+   3,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Türkçe",
+  "name": "Anlatım Bozukluğu",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Problemler",
+  "counts": [
+   11,
+   12,
+   13,
+   11,
+   13,
+   10,
+   11,
+   12,
+   15
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Temel Kavramlar",
+  "counts": [
+   4,
+   4,
+   1,
+   3,
+   3,
+   2,
+   1,
+   3,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Sayı Basamakları",
+  "counts": [
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Fonksiyonlar",
+  "counts": [
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Mutlak Değer",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Kümeler",
+  "counts": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Olasılık",
+  "counts": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Permütasyon ve Kombinasyon",
+  "counts": [
+   1,
+   1,
+   2,
+   0,
+   0,
+   1,
+   3,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Köklü Sayılar",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Basit Eşitsizlikler",
+  "counts": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   3,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Denklem Çözme",
+  "counts": [
+   2,
+   1,
+   0,
+   2,
+   0,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Polinomlar",
+  "counts": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Çarpanlara Ayırma",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Rasyonel Sayılar",
+  "counts": [
+   0,
+   1,
+   3,
+   0,
+   2,
+   2,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Bölme ve Bölünebilme",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Üslü Sayılar",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Veri ve İstatistik",
+  "counts": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Oran ve Orantı",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "Mantık",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Matematik",
+  "name": "EBOB ve EKOK",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Açılar ve Üçgenler",
+  "counts": [
+   3,
+   2,
+   2,
+   4,
+   4,
+   5,
+   5,
+   4,
+   4
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Katı Cisimler",
+  "counts": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Dikdörtgen",
+  "counts": [
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Çokgenler",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Yamuk",
+  "counts": [
+   1,
+   0,
+   2,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Kare",
+  "counts": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Analitik Geometri",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Çember ve Daire",
+  "counts": [
+   1,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Deltoid",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Geometri",
+  "name": "Eşkenar Dörtgen",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Optik",
+  "counts": [
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Kuvvet ve Hareket",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Isı, Sıcaklık ve Genleşme",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Kaldırma Kuvveti",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Elektrostatik",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Fizik Bilimine Giriş",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Madde ve Özellikleri",
+  "counts": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Elektrik ve Manyetizma",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   2,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "İş, Güç ve Enerji",
+  "counts": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Dalgalar",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Fizik",
+  "name": "Basınç",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Kimyasal Türler Arası Etkileşimler",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Maddenin Halleri",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Kimya Bilimi",
+  "counts": [
+   2,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Atom ve Periyodik Sistem",
+  "counts": [
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Kimyanın Temel Kanunları",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Kimya Her Yerde",
+  "counts": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Asit, Baz ve Tuz",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Karışımlar",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Kimya",
+  "name": "Kimyasal Hesaplamalar",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Hücre Bölünmeleri ve Üreme",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Canlıların Sınıflandırılması",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Canlıların Temel Bileşenleri",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Ekosistem Ekolojisi",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Güncel Çevre Sorunları",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Hücre Zarından Madde Geçişi",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Kalıtım",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Canlıların Ortak Özellikleri",
+  "counts": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Biyoloji",
+  "name": "Hücre ve Organelleri",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "İlk ve Orta Çağlarda Türk Dünyası",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "Türklerin İslamiyet'i Kabulü ve İlk Türk İslam Devletleri",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "Beylikten Devlete Osmanlı",
+  "counts": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "Uluslararası İlişkilerde Denge Stratejisi (1774-1914)",
+  "counts": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "XX. Yüzyıl Başlarında Osmanlı Devleti ve Dünya",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "Millî Mücadele",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "Atatürkçülük ve Türk İnkılabı",
+  "counts": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Tarih",
+  "name": "Dünya Gücü Osmanlı",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Doğa ve İnsan",
+  "counts": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Harita Bilgisi",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "İklim Bilgisi",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Nüfus ve Yerleşme",
+  "counts": [
+   1,
+   2,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Doğal Afetler",
+  "counts": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "İç ve Dış Kuvvetler",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Bölgeler",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Dünya'nın Şekli ve Hareketleri",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Ekonomik Faaliyetler",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Coğrafya",
+  "name": "Türkiye'nin Yer Şekilleri",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Bilgi Felsefesi",
+  "counts": [
+   2,
+   1,
+   1,
+   0,
+   2,
+   2,
+   1,
+   3,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Ahlak Felsefesi",
+  "counts": [
+   1,
+   1,
+   2,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Varlık Felsefesi",
+  "counts": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Din Felsefesi",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Felsefenin Konusu",
+  "counts": [
+   0,
+   1,
+   0,
+   2,
+   1,
+   2,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Bilim Felsefesi",
+  "counts": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Siyaset Felsefesi",
+  "counts": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "Sanat Felsefesi",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "İlk Çağ Felsefesi",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Felsefe",
+  "name": "20. Yüzyıl Felsefesi",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "Bilgi ve İnanç",
+  "counts": [
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "Hz. Muhammed",
+  "counts": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "İslam ve İbadet",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "Gençlik ve Değerler",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "Vahiy ve Akıl",
+  "counts": [
+   1,
+   0,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "Din, Kültür ve Medeniyet",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "Allah ve İnsan İlişkisi",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "Din ve İslam",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "TYT",
+  "subject": "Din Kültürü",
+  "name": "İslam Düşüncesinde İtikadi, Siyasi ve Fıkhi Yorumlar",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Trigonometri",
+  "counts": [
+   3,
+   3,
+   4,
+   5,
+   4,
+   5,
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "İntegral",
+  "counts": [
+   4,
+   4,
+   0,
+   4,
+   4,
+   0,
+   5,
+   3,
+   3
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Permütasyon, Kombinasyon, Olasılık, Binom",
+  "counts": [
+   2,
+   2,
+   3,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Türev",
+  "counts": [
+   4,
+   4,
+   0,
+   3,
+   4,
+   0,
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Logaritma",
+  "counts": [
+   2,
+   3,
+   3,
+   1,
+   2,
+   3,
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Temel Kavramlar",
+  "counts": [
+   1,
+   2,
+   2,
+   3,
+   2,
+   4,
+   2,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Fonksiyonlar",
+  "counts": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Limit",
+  "counts": [
+   2,
+   2,
+   0,
+   2,
+   2,
+   0,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Diziler",
+  "counts": [
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Polinomlar",
+  "counts": [
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Mantık",
+  "counts": [
+   4,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "2. Dereceden Denklemler ve Eşitsizlikler",
+  "counts": [
+   1,
+   0,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Parabol",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Karmaşık Sayılar",
+  "counts": [
+   1,
+   1,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Kümeler",
+  "counts": [
+   0,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Basit Eşitsizlikler",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Mutlak Değer",
+  "counts": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Bölme ve Bölünebilme",
+  "counts": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Sayı Basamakları",
+  "counts": [
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Üslü Sayılar",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "EBOB ve EKOK",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Çarpanlara Ayırma",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Matematik",
+  "name": "Köklü Sayılar",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Çember ve Daire",
+  "counts": [
+   1,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Doğrunun Analitiği",
+  "counts": [
+   2,
+   1,
+   1,
+   2,
+   1,
+   0,
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Katı Cisimler",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Dönüşüm Geometrisi",
+  "counts": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Doğruda ve Üçgende Açı",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   3,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Çemberin Analitiği",
+  "counts": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Çokgenler",
+  "counts": [
+   1,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Özel Üçgenler",
+  "counts": [
+   2,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Özel Dörtgenler",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Açı ve Kenar Bağıntıları",
+  "counts": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Noktanın Analitiği",
+  "counts": [
+   0,
+   0,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Geometri",
+  "name": "Üçgende Alan ve Benzerlik",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Anlam Bilgisi",
+  "counts": [
+   4,
+   3,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Metin Türleri",
+  "counts": [
+   3,
+   6,
+   2,
+   4,
+   3,
+   2,
+   2,
+   4,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Şiir Bilgisi",
+  "counts": [
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   3,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Edebi Sanatlar",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Divan Edebiyatı",
+  "counts": [
+   4,
+   2,
+   5,
+   4,
+   4,
+   3,
+   4,
+   3,
+   5
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Tanzimat Edebiyatı",
+  "counts": [
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Servet-i Fünun Ve Fecr-i Ati Edebiyatı",
+  "counts": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   2,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Milli Edebiyat",
+  "counts": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Cumhuriyet Dönemi Edebiyatı",
+  "counts": [
+   5,
+   5,
+   2,
+   3,
+   3,
+   2,
+   3,
+   2,
+   3
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Batı Edebiyat Akımları",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "İslamiyet Öncesi Türk Edebiyatı ve Geçiş Dönemi",
+  "counts": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Edebiyat",
+  "name": "Halk Edebiyatı",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   2,
+   2,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "İndüksiyon, Alternatif Akım ve Transformatörler",
+  "counts": [
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Dalga Mekaniği",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Basit Harmonik Hareket",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Düzgün Çembersel Hareket",
+  "counts": [
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Elektrik Alan ve Potansiyel",
+  "counts": [
+   1,
+   1,
+   1,
+   2,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Atom Fiziğine Giriş ve Radyoaktivite",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Modern Fiziğin Teknolojideki Uygulamaları",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Modern Fizik",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   2,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Atışlar",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "İtme ve Momentum",
+  "counts": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Newton'un Hareket Yasaları",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Kuvvet, Tork ve Denge",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Kütle Çekim ve Kepler Yasaları",
+  "counts": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Dönme, Yuvarlanma ve Açısal Momentum",
+  "counts": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Hareket",
+  "counts": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "İş, Güç ve Enerji",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Manyetik Alan ve Manyetik Kuvvet",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Vektörler",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Basit Makineler",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Fizik",
+  "name": "Paralel Levhalar ve Sığa",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Organik Kimya",
+  "counts": [
+   4,
+   3,
+   1,
+   3,
+   3,
+   1,
+   3,
+   4,
+   4
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Kimya ve Elektrik",
+  "counts": [
+   2,
+   2,
+   3,
+   2,
+   2,
+   3,
+   2,
+   2,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Sıvı Çözeltiler",
+  "counts": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Gazlar",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Kimyasal Tepkimelerde Enerji",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Kimyasal Tepkimelerde Hız",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Asit ve Baz Dengesi",
+  "counts": [
+   1,
+   2,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Periyodik Sistem",
+  "counts": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Kimyasal Hesaplamalar",
+  "counts": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Atom ve Yapısı",
+  "counts": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Kimyasal Tepkimelerde Denge",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Modern Atom Teorisi",
+  "counts": [
+   0,
+   0,
+   2,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Kimya",
+  "name": "Çözünürlük Dengesi",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Genden Proteine",
+  "counts": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   1,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Komünite ve Popülasyon Ekolojisi",
+  "counts": [
+   2,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Bitki Biyolojisi",
+  "counts": [
+   2,
+   3,
+   0,
+   2,
+   2,
+   0,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Dolaşım Sistemi",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Fotosentez ve Kemosentez",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Üriner Sistem",
+  "counts": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Canlılar ve Çevre",
+  "counts": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Destek ve Hareket Sistemi",
+  "counts": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Sinir Sistemi",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Endokrin Sistem",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   2,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Hücresel Solunum",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Solunum Sistemi",
+  "counts": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Sindirim Sistemi",
+  "counts": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Duyu Organları",
+  "counts": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Üreme Sistemi ve Embriyonik Gelişim",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Biyoloji",
+  "name": "Canlılık ve Enerji",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Millî Mücadele",
+  "counts": [
+   1,
+   3,
+   4,
+   4,
+   5,
+   5,
+   3,
+   4,
+   4
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "İlk ve Orta Çağlarda Türk Dünyası",
+  "counts": [
+   3,
+   2,
+   2,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "XX. Yüzyıl Başlarında Osmanlı Devleti ve Dünya",
+  "counts": [
+   3,
+   4,
+   2,
+   1,
+   0,
+   1,
+   3,
+   1,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Atatürkçülük ve Türk İnkılabı",
+  "counts": [
+   2,
+   2,
+   2,
+   3,
+   1,
+   1,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Beylikten Devlete Osmanlı",
+  "counts": [
+   2,
+   1,
+   1,
+   0,
+   3,
+   2,
+   2,
+   2,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Türklerin İslamiyet'i Kabulü ve İlk Türk İslam Devletleri",
+  "counts": [
+   1,
+   1,
+   1,
+   3,
+   1,
+   1,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "İslam Medeniyetinin Doğuşu",
+  "counts": [
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Uluslararası İlişkilerde Denge Stratejisi (1774-1914)",
+  "counts": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   2,
+   3,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Tarih ve Zaman",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "İnsanlığın İlk Dönemleri",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Dünya Gücü Osmanlı",
+  "counts": [
+   2,
+   1,
+   0,
+   1,
+   0,
+   2,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "İki Savaş Arasındaki Dönemde Türkiye ve Dünya",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "II. Dünya Savaşı Sürecinde ve Sonrasında Türkiye ve Dünya",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   2,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "XXI. Yüzyılın Eşiğinde Türkiye ve Dünya",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Değişim Çağında Avrupa ve Osmanlı",
+  "counts": [
+   0,
+   2,
+   2,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Yerleşme ve Devletleşme Sürecinde Selçuklu Türkiyesi",
+  "counts": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Sermaye ve Emek",
+  "counts": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Değişen Dünya Dengeleri Karşısında Osmanlı Siyaseti",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Devletleşme Sürecinde Savaşçılar ve Askerler",
+  "counts": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Devrimler Çağında Değişen Devlet ve Toplum İlişkileri",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Tarih",
+  "name": "Sultan ve Osmanlı Merkez Teşkilatı",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Ekosistem",
+  "counts": [
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Ekstrem Doğa Olayları ve Küresel İklim Değişikliği",
+  "counts": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Yerleşmelerin Özellikleri",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Geçmişten Geleceğe Şehir ve Ekonomi",
+  "counts": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   0,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Türkiye'de Ekonomi",
+  "counts": [
+   4,
+   2,
+   1,
+   3,
+   2,
+   4,
+   1,
+   3,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Türkiye'nin İşlevsel Bölgeleri ve Kalkınma Projeleri",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Küresel Ticaret",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Uluslararası Örgütler",
+  "counts": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Bölgeler ve Ülkeler",
+  "counts": [
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Çevre ve Toplum",
+  "counts": [
+   3,
+   3,
+   2,
+   3,
+   2,
+   2,
+   4,
+   3,
+   3
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Nüfus Politikaları",
+  "counts": [
+   0,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Ekonomik Faaliyetler ve Doğal Kaynaklar",
+  "counts": [
+   0,
+   1,
+   3,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Ülkeler Arası Etkileşimler",
+  "counts": [
+   0,
+   1,
+   0,
+   2,
+   2,
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Coğrafya",
+  "name": "Kültür Bölgeleri",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Klasik Mantık",
+  "counts": [
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   0,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Mantığa Giriş",
+  "counts": [
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Bilgi Felsefesi",
+  "counts": [
+   1,
+   2,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Öğrenme, Bellek, Düşünme",
+  "counts": [
+   2,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Varlık Felsefesi",
+  "counts": [
+   1,
+   1,
+   2,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Birey ve Toplum",
+  "counts": [
+   1,
+   1,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Toplumsal Değişme ve Gelişme",
+  "counts": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Toplumsal Yapı",
+  "counts": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Toplumsal Kurumlar",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Felsefe ve Bilim",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Psikolojinin Temel Süreçleri",
+  "counts": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   2,
+   2
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Psikoloji Bilimini Tanıyalım",
+  "counts": [
+   0,
+   1,
+   3,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Sosyolojiye Giriş",
+  "counts": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Toplum ve Kültür",
+  "counts": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Din Felsefesi",
+  "counts": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "20. Yüzyıl Felsefesi",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Mantık ve Dil",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Ruh Sağlığının Temelleri",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Ahlak Felsefesi",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Felsefe Grubu",
+  "name": "Sanat Felsefesi",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Kur'an'da Bazı Kavramlar",
+  "counts": [
+   3,
+   1,
+   2,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Kur'an'a Göre Hz. Muhammed",
+  "counts": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   1,
+   2,
+   1,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Hint ve Çin Dinleri",
+  "counts": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "İslam ve Bilim",
+  "counts": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "İslam Düşüncesinde Tasavvufi Yorumlar ve Mezhepler",
+  "counts": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   0,
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "İnançla İlgili Meseleler",
+  "counts": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "İslam'da İbadet",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Allah ve İnsan İlişkisi",
+  "counts": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Yahudilik ve Hristiyanlık",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Anadolu'da İslam",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Güncel Dinî Meseleler",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "exam": "AYT",
+  "subject": "Din Kültürü",
+  "name": "Dünya ve Ahiret",
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ }
+]

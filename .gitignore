@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+.env.local
+*.tmp
+*.log
+test-results
+.netlify
+
+*.tmp.png
+YKSTracker-Netlify.zip
+.env.*
+!.env.example
+*.pem
+*.key
+client_secret*.json
+supabase/.temp/
